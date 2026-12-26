@@ -1,1 +1,1 @@
-i am fucking tired
+Console.WriteLine(" i am tired");
